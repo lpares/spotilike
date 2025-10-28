@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <!-- Ellipses colorées (inspirées de Spotify) -->
+  <ellipse cx="30" cy="30" rx="20" ry="20" fill="#1DB954"/>
+  <ellipse cx="50" cy="30" rx="20" ry="20" fill="#191414"/>
+  <ellipse cx="70" cy="30" rx="20" ry="20" fill="#1DB954"/>
+
+  <!-- Texte "spotilike" -->
+  <text x="100" y="38" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffffff">Spotilike</text>
+</svg>

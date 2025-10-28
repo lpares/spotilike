@@ -1,0 +1,8 @@
+## API
+.vscode/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+frontend/node_modules/
+sql/
